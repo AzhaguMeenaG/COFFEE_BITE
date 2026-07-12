@@ -65,8 +65,8 @@ This project showcases an elegant UI to display menu items, cafe details, and pr
 ---
 
 ## 📬 Contact & Feedback
-📧 [23cseb24shreevikhashinij@gmail.com](mailto:23cseb24shreevikhashinij@gmail.com)  
-🔗 [GitHub Profile](https://github.com/ShreevikhashiniJ123)
+📧 [azhagumeenag@gmail.com](mailto:azhagumeenag@gmail.com)  
+
 
 ---
 
