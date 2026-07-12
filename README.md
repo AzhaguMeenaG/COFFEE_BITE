@@ -70,5 +70,5 @@ This project showcases an elegant UI to display menu items, cafe details, and pr
 
 ---
 
-✨ *Made with ❤️ by Shree Vikhashini J*
+✨ *Made with ❤️ by Azhagu Meena G*
 
